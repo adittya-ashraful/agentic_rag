@@ -1,0 +1,12 @@
+# Python compilation files
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Project specific data directories
+markdown_docs/
+parent_store/
+qdrant_db/
+uploaded_files/

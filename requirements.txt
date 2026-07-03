@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+streamlit
+requests
+python-dotenv
+pydantic
+python-multipart
+langchain
+langchain-core
+langchain-openai
+langchain-qdrant
+langchain-text-splitters
+langgraph
+qdrant-client
+pymupdf
+pymupdf4llm
+tiktoken
